@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome UiBank-Login",
+  "Type": "Screen",
+  "Id": "JdSWEVA-XUahB87WRJsPkQ",
+  "Reference": "RihB6kp_Pk2O0gFhNRk_tA/JdSWEVA-XUahB87WRJsPkQ",
+  "ParentRef": "RihB6kp_Pk2O0gFhNRk_tA/uhGt2xM1f0q-N-au8WJWFQ",
+  "Created": "2026-06-03T18:19:11.2058834Z",
+  "Updated": "2026-06-03T18:19:11.2058834Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.31.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

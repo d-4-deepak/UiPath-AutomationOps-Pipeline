@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Register For Account",
+  "Type": "Element",
+  "Id": "-fn_VElT4k6DvBw7Yz13Kw",
+  "Reference": "RihB6kp_Pk2O0gFhNRk_tA/-fn_VElT4k6DvBw7Yz13Kw",
+  "ParentRef": "RihB6kp_Pk2O0gFhNRk_tA/JdSWEVA-XUahB87WRJsPkQ",
+  "Created": "2026-06-03T18:19:49.5388748Z",
+  "Updated": "2026-06-03T18:19:49.5388748Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.31.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="IVV-VSuBr06wV78YaehWpQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="uibank.uipath.com/login" DesignTimeRectangle="597, 851, 179, 44" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Register For Account' id='emailHelp' tag='SMALL' /&gt;" Guid="1b8a5005-4278-4a0c-b3b7-57c4b3207759" ScopeSelectorArgument="&lt;html app='chrome.exe' title='UiBank-Login' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="None">
+      <imageRef attrName="InformativeScreenshot" originalValue="b0310eb58d763840718cd0d5288dda90.jpg" xmlns="">0dbX7Gqe1zUG_z1F0s9pfdw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
